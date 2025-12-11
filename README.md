@@ -155,6 +155,7 @@ For the final extension of the project, I implemented a User Profile & Password 
 This feature adds new authenticated routes where a user can update their personal information (first name, last name, email, and username) and securely change their password. To achieve this, I updated the FastAPI routes, created new Pydantic schemas, and implemented password hashing and verification logic inside the User model. The feature also required new frontend templates, including forms for updating profile details and entering new password information.
 
 Completing this project gave me valuable experience in full-stack development, automated testing, and DevOps practices. The combination of BREAD operations, a new user profile feature, Docker deployment, and continuous integration provided a realistic simulation of software engineering workflows. Overcoming the difficulties helped strengthen my problem-solving skills and deepened my understanding of building secure, maintainable, and production-ready applications.
+
 ---
 
 # ✅ Final Submission Includes:
